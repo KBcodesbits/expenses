@@ -1,1 +1,1 @@
-{"1/10/26": {"expense": "pet supplies", "expense type": "house", "amount": 10}, "1/11/26": {"expense": "lunch", "expense type": "food", "amount": 20}}
+{"1/10/26": {"expense": "pet supplies", "expense type": "house", "amount": 10}, "1/11/26": {"expense": "lunch", "expense type": "food", "amount": 20}, "1/12/26": [{"expense": "grocery", "expense type": "food", "amount": 30}, {"expense": "funch", "expense type": "fun", "amount": 400}, {"expense": "golf", "expense type": "fun", "amount": 40}]}
